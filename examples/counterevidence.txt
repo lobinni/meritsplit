@@ -1,0 +1,27 @@
+COUNTEREVIDENCE ARTIFACT — TEMPLATE
+
+Challenger:       [wallet address of the submitting roster member]
+Target:           [wallet address being challenged]
+Project:          [project title or identifier]
+Published at:     [immutable https address of this exact file]
+SHA-256:          [digest of these bytes after you replace the placeholders]
+
+1. WHAT IS DISPUTED
+   [State which part of the proposed allocation you contest and why.]
+
+2. OBSERVED FACTS
+   [Give verifiable observations: duplicated output, incomplete scope,
+   work attributable elsewhere. Prefer facts a reviewer can recheck.]
+
+3. SUPPORTING REFERENCES
+   [Addresses of the material you rely on, each pinned to a commit.]
+
+4. WHAT A CORRECT SHARE WOULD LOOK LIKE
+   [Describe the outcome you consider fair for the roster, without
+   prescribing scores.]
+
+Notes for the desk:
+- One challenge per roster member, and only inside the challenge window.
+- The challenge is appended to the bundle and reconsidered in the next round.
+- Reasonable challenges are part of the protocol: the desk does not treat a
+  challenge as an accusation.

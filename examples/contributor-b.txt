@@ -1,0 +1,30 @@
+CONTRIBUTION ARTIFACT — TEMPLATE
+
+Contributor:      [wallet address of the submitting roster member]
+Project:          [project title or identifier]
+Published at:     [immutable https address of this exact file]
+SHA-256:          [digest of these bytes after you replace the placeholders]
+
+1. WHAT WAS DELIVERED
+   [Describe the concrete work this roster member completed, with references
+   a reviewer can open.]
+
+2. EVIDENCE
+   [List the artifacts that back the claim: documents, measurements, review
+   threads, published outputs. A report is an unverified claim until the
+   reviewer can open it.]
+
+3. INTERACTION WITH OTHER CONTRIBUTIONS
+   [State which parts build on another roster member's work and which parts
+   are independent. Overlap is expected; describe it plainly.]
+
+4. LIMITATIONS
+   [Anything unfinished, approximate or dependent on a future step.]
+
+5. RELATIONSHIP TO THE OBJECTIVE
+   [How this work advances the objective recorded for the project.]
+
+Notes for the desk:
+- One artifact per roster wallet, submitted before the submission deadline.
+- The digest must match the published bytes exactly, otherwise the round is
+  recorded as inconclusive.

@@ -1,0 +1,41 @@
+name: Contract and desk behavior
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  behavior:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install contract test dependencies
+        run: pip install -r requirements-test.txt
+
+      - name: Contract tests
+        run: python -m pytest tests -q
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Desk behavior tests
+        run: node --test tests/*.test.mjs
+
+      - name: Script syntax
+        run: |
+          node --check scripts/prepare-site.mjs
+          node --check scripts/set-address.mjs
+          node --check scripts/verify-live.mjs
+
+      - name: Deployment record
+        run: node scripts/prepare-site.mjs
+
+      - name: Desk build
+        run: npm ci && npm run build

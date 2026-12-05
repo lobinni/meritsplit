@@ -1,0 +1,38 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "0xA377559c71afa0862E8696ccd0BEc9c2fa271f60",
+  "sourceCommit": "",
+  "deploymentTransaction": "0x20e645dc099c2b2634b27a357d0970fd96b962fecf28c5ea7b4be14b970f8cfb",
+  "versionReturned": "meritsplit.v2",
+  "project": {
+    "id": "",
+    "state": "",
+    "title": "",
+    "rosterSize": null,
+    "submissionDeadline": null,
+    "challengeDeadline": null,
+    "confirmationDeadline": null,
+    "contributionsRegistered": null
+  },
+  "round": {
+    "id": "",
+    "verdict": "",
+    "reason": "",
+    "allocationTotalBasisPoints": null,
+    "challengesRecorded": null
+  },
+  "consent": {
+    "rule": "all_named_contributors",
+    "confirmed": null,
+    "rosterSize": null
+  },
+  "decision": {
+    "finalHash": "",
+    "matchesExplorer": null
+  },
+  "evidencePack": "",
+  "performedAt": "",
+  "performedBy": "",
+  "notes": "Deployment facts above were read from the explorer and the chain on 2026-12-05. Fill every empty field with values you observe during your own run; never copy them from another record."
+}

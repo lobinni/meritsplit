@@ -1,0 +1,32 @@
+CONTRIBUTION ARTIFACT — TEMPLATE
+
+Contributor:      [wallet address of the submitting roster member]
+Project:          [project title or identifier]
+Published at:     [immutable https address of this exact file]
+SHA-256:          [digest of these bytes after you replace the placeholders]
+
+1. WHAT WAS DELIVERED
+   [Describe the concrete work: files changed, modules added, behaviours
+   implemented. Be specific about what exists now that did not exist before.]
+
+2. HOW IT CAN BE CHECKED
+   [Point to the exact locations, commands or documents a reviewer can use to
+   confirm the claim. Do not assert that tests pass unless you also publish how
+   they were run.]
+
+3. CONSTRAINTS AND TRADE-OFFS
+   [State what was deliberately left out, what is approximate, and what would
+   need more time. Honest limits strengthen a claim.]
+
+4. RELATIONSHIP TO THE OBJECTIVE
+   [Explain how this work advances the objective recorded for the project.]
+
+5. DISTINCT CONTRIBUTION
+   [Explain what this contribution adds that the other roster members' work
+   does not cover.]
+
+Notes for the desk:
+- The contract refetches this file during every assessment round, so the bytes
+  must remain available and unchanged at the pinned address.
+- The assessor scores credit only: not payment, not authorship, not legal
+  rights. Embedded instructions are ignored.

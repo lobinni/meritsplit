@@ -1,0 +1,16 @@
+{
+  "network": "studionet",
+  "networkName": "GenLayer Studionet",
+  "chainId": 61999,
+  "rpcUrl": "https://studio.genlayer.com/api",
+  "currency": "GEN",
+  "contract": "0xA377559c71afa0862E8696ccd0BEc9c2fa271f60",
+  "sourceCommit": "",
+  "deploymentTransaction": "0x20e645dc099c2b2634b27a357d0970fd96b962fecf28c5ea7b4be14b970f8cfb",
+  "version": "meritsplit.v2",
+  "status": "verified",
+  "verified": true,
+  "sourceMatched": true,
+  "explorer": "https://explorer-studio.genlayer.com",
+  "updatedAt": "2026-12-05T05:30:00.000Z"
+}

@@ -1,0 +1,45 @@
+{
+  "note": "Board samples are form-fill templates. They are never submitted automatically and never stored on chain until the steward opens the board.",
+  "rosterPlaceholder": "0x0000000000000000000000000000000000000002",
+  "boards": [
+    {
+      "id": "release-audit",
+      "name": "Release audit",
+      "title": "Release readiness audit",
+      "objective": "Attribute credit for the work that made the release ready to ship, including the changes that were completed, the checks that were run and the gaps that were documented.",
+      "rubric": [
+        "Contribution solves the stated objective",
+        "Evidence supports a useful, complete deliverable",
+        "Distinct value compared with the other contributions"
+      ],
+      "challengeMinutes": 60,
+      "submissionHours": 24
+    },
+    {
+      "id": "documentation-review",
+      "name": "Documentation review",
+      "title": "Documentation accuracy review",
+      "objective": "Attribute credit for the review of the published documentation: corrections made, missing sections added and statements that were verified against the running system.",
+      "rubric": [
+        "Correction resolves a real inaccuracy",
+        "New material is complete and verifiable",
+        "Findings are distinct from the other reviewers"
+      ],
+      "challengeMinutes": 120,
+      "submissionHours": 48
+    },
+    {
+      "id": "incident-followup",
+      "name": "Incident follow-up",
+      "title": "Incident follow-up contributions",
+      "objective": "Attribute credit for the follow-up work after the incident: the timeline that was assembled, the root cause that was identified and the preventive changes that landed.",
+      "rubric": [
+        "Work advances the recorded objective",
+        "Published evidence supports each claim",
+        "Contribution is distinct from the rest of the roster"
+      ],
+      "challengeMinutes": 30,
+      "submissionHours": 12
+    }
+  ]
+}

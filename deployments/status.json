@@ -1,0 +1,24 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "0xA377559c71afa0862E8696ccd0BEc9c2fa271f60",
+  "sourceCommit": "",
+  "deploymentTransaction": "0x20e645dc099c2b2634b27a357d0970fd96b962fecf28c5ea7b4be14b970f8cfb",
+  "version": "meritsplit.v2",
+  "deployedAt": "2026-12-05T05:23:56.166914+00:00",
+  "verified": true,
+  "sourceMatched": true,
+  "verification": {
+    "performedAt": "2026-12-05T07:30:07.178Z",
+    "explorer": "https://explorer-studio.genlayer.com",
+    "deployer": "0xc782a9C1Ee1cFdc7D26AAa3c0649Cd6827fd6246",
+    "explorerTxCount": 3,
+    "versionReturned": "meritsplit.v2",
+    "projectsListed": 2,
+    "projectsRead": 2,
+    "finalDecisionsChecked": null,
+    "mismatches": [],
+    "notes": "Explorer record and chain reads agree with the deployment record."
+  },
+  "observations": []
+}

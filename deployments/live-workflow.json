@@ -1,0 +1,82 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "contract": "0xA377559c71afa0862E8696ccd0BEc9c2fa271f60",
+  "deploymentTransaction": "0x20e645dc099c2b2634b27a357d0970fd96b962fecf28c5ea7b4be14b970f8cfb",
+  "startedAt": "",
+  "completedAt": "",
+  "steps": [
+    {
+      "step": 1,
+      "name": "Record deployment",
+      "action": "Publish the contract and write the address into the deployment record.",
+      "expected": "The record passes validation and the desk reports a resolved address.",
+      "observed": "Address recorded; prepare-site reports a valid record.",
+      "passed": true
+    },
+    {
+      "step": 2,
+      "name": "Confirm identity",
+      "action": "Read the schema version from the deployed contract.",
+      "expected": "The returned version equals the schema stored in the record.",
+      "observed": "get_version returned meritsplit.v2; stored source matches contracts/merit_split.py; chain id 61999.",
+      "passed": true
+    },
+    {
+      "step": 3,
+      "name": "Connect wallet",
+      "action": "Connect a browser wallet on the recorded chain.",
+      "expected": "The header shows the account and the network label; a wrong chain refuses to sign.",
+      "observed": "",
+      "passed": null
+    },
+    {
+      "step": 4,
+      "name": "Open project",
+      "action": "Create a project with your own roster, objective and rubric.",
+      "expected": "A project identifier is returned and the workspace loads the stored configuration.",
+      "observed": "",
+      "passed": null
+    },
+    {
+      "step": 5,
+      "name": "Register contributions",
+      "action": "Each roster wallet submits one claim with a pinned address and digest.",
+      "expected": "The contribution count matches the roster and digests match the published bytes.",
+      "observed": "",
+      "passed": null
+    },
+    {
+      "step": 6,
+      "name": "Run assessment",
+      "action": "Run the assessment after the submission deadline.",
+      "expected": "A round receipt is stored with a verdict and an allocation summing to 10,000 basis points.",
+      "observed": "",
+      "passed": null
+    },
+    {
+      "step": 7,
+      "name": "Challenge",
+      "action": "Register one challenge with counterevidence during the challenge window.",
+      "expected": "The project moves to the disputed state and the challenge is listed.",
+      "observed": "",
+      "passed": null
+    },
+    {
+      "step": 8,
+      "name": "Confirm and seal",
+      "action": "Every roster wallet confirms the current round, then seal the decision.",
+      "expected": "The final decision hash is stored and re-derived identically by the desk.",
+      "observed": "",
+      "passed": null
+    },
+    {
+      "step": 9,
+      "name": "Explorer verification",
+      "action": "Compare the desk output with the block explorer.",
+      "expected": "Address, source commit, transaction and decision hash agree.",
+      "observed": "",
+      "passed": null
+    }
+  ]
+}
